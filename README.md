@@ -1,3 +1,5 @@
+**[Try the live app](https://kamal3148.github.io/retail-restock-manager/)**
+
 # Retail Restock Manager
 
 A mobile-friendly checklist for counting shelf shortages, picking stock from the back room, and reviewing completed restocks. It is designed for convenience stores, grocery stores, and vape shops that restock cigarettes, vape products, or other items sold in cartons.
