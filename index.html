@@ -1,14 +1,14 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#00843d"><meta name="robots" content="noindex"><meta name="description" content="Count cartons, track collection, and review restock batches."><title>Retail Restock Manager</title><link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png"><link rel="stylesheet" href="./style.css"></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#00843d"><meta name="robots" content="noindex"><meta name="description" content="Count stock, track collection, and review restock batches."><title>Retail Restock Manager</title><link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png"><link rel="stylesheet" href="./style.css?v=products"></head>
 <body><header class="top"><div class="shell mast"><div class="brand"><span class="brand-mark" aria-hidden="true"></span><div><strong>Restock Manager</strong></div></div><span class="store">Store operations</span></div></header>
 <nav aria-label="Main navigation"><div class="shell links" id="nav"></div></nav>
 <main class="shell" id="main"></main><div id="feedback" role="status" aria-live="polite"></div>
 <dialog id="confirmation" aria-labelledby="confirm-title"><form method="dialog"><h2 id="confirm-title">Are you sure you want to complete this restock?</h2><p>The completed batch will be saved to Restock History.</p><div class="dialog-actions"><button value="cancel" autofocus>Cancel</button><button class="primary" value="complete">Complete Restock</button></div></form></dialog>
 <dialog id="collection-quantity" aria-labelledby="quantity-title"><form method="dialog">
-<h2 id="quantity-title">How many cartons did you collect?</h2><p id="quantity-product"></p>
-<label for="cartons-collected">Cartons collected</label>
+<h2 id="quantity-title">How many did you collect?</h2><p id="quantity-product"></p>
+<label for="cartons-collected">Quantity collected</label>
 <input id="cartons-collected" type="number" inputmode="numeric" min="1" step="1" required autofocus aria-describedby="quantity-summary">
 <output id="quantity-summary" for="cartons-collected"></output>
 <div class="dialog-actions"><button value="cancel" formnovalidate>Cancel</button><button class="primary" value="save">Save Quantity</button></div>
 </form></dialog>
-<script type="module" src="./app.js"></script></body></html>
+<script type="module" src="./app.js?v=products"></script></body></html>

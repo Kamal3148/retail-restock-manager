@@ -114,3 +114,9 @@ dialog p { margin-top: .55rem; }
   .action-bar { position: static; margin-top: .85rem; padding: .8rem 0 0; gap: .5rem; }
   #feedback { bottom: 1.25rem; right: 1.25rem; left: auto; min-width: 18rem; }
 }
+.catalog-list { margin-top: 1rem; }
+#product-editor label { margin-top: .65rem; }
+#product-editor select { min-height: 44px; width: 100%; font: inherit; padding: .55rem; border: 1px solid var(--line); border-radius: .65rem; }
+#product-error:not(:empty) { padding-top: .65rem; color: #8d271a; }
+.product label small { display: block; color: var(--muted); text-transform: capitalize; }
+.metrics strong { font-size: 1rem; }
